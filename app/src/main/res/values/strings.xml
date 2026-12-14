@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Tracks</string>
+    <string name="afegir">Afegir track</string>
+    <string name="titol">Títol</string>
+    <string name="cantant">Cantant</string>
+    <string name="guardar">Guardar</string>
+    <string name="esborrar">Esborrar</string>
+    <string name="nou_track">Nou track</string>
+    <string name="editar_track">Editar track</string>
+    <string name="error_connexio">No s\'ha pogut connectar amb el servidor</string>
+    <string name="camps_buits">Omple el títol i el cantant</string>
+</resources>
